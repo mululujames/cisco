@@ -1,0 +1,6 @@
+{
+  "name": "Cisco Command Helper",
+  "description": "Assistant expert et référence interactive pour les commandes Cisco IOS et IOS-XE en français : syntaxe, modes CLI, vérifications, risques et correction de configurations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
